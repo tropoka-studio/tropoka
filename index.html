@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="utf-8">
+<title>Tropoka</title>
+<meta name="claude:search" content="Website perkenalan Tropoka, startup teknologi dari Indonesia. Isinya aplikasi dan robot yang lagi dibikin, visi, video perkenalan, dan link sosial media. Di bagian atas ada garis kusut yang bisa digeser sampai lurus. Tampilannya hitam, putih, dan biru. Landing page, company profile.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Cara baru, jalan baru. Teknologi simpel buat siapa aja, dari aplikasi sampai robot.">
+<meta property="og:title" content="Tropoka">
+<meta property="og:description" content="Cara baru, jalan baru. Teknologi simpel buat siapa aja, dari aplikasi sampai robot.">
+<link rel="icon" href="ikon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Urbanist:wght@500;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--night:#111318;--blue:#2F5BFF;--sky:#5E82FF;
+--paper:light-dark(#fff,#1c1f27);--ink:light-dark(#111318,#fff);--soft:light-dark(#4d525e,#c0c5d0);--line:light-dark(#2F5BFF,#5E82FF);--block:light-dark(#e6e9ef,#343946);--side:light-dark(#cfd4de,#272b35);--rule:light-dark(#dfe2e8,#3a3f4b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:500 18px/1.55 Urbanist,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul{margin:0}
+h1,h2,h3{font-weight:700;line-height:1.08;letter-spacing:-.015em;text-wrap:balance}
+h1{font-size:clamp(42px,6.6vw,84px)}
+h2{font-size:clamp(34px,4.6vw,58px)}
+h3{font-size:clamp(22px,2.3vw,30px)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--sky);outline-offset:4px;border-radius:6px}
+.in{width:min(1240px,100% - max(10vw,40px));margin-inline:auto}
+.dark{background:var(--night);color:#fff}
+.dark p{color:#c6cad4}
+
+header .in{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-block:18px}
+header svg,footer svg{display:block;height:36px;width:auto}
+nav{display:flex;gap:4px}
+nav a{padding:10px 14px;text-decoration:none;font-weight:600;font-size:17px}
+nav a:hover{color:#a9bbff}
+
+.hero{min-height:min(100svh,900px);display:flex;flex-direction:column}
+.hero .say{padding-top:clamp(28px,5vw,72px)}
+.hero .say p{font-size:clamp(19px,1.9vw,24px);line-height:1.4;max-width:30em;margin-top:18px}
+.go{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.go a{display:inline-flex;align-items:center;min-height:50px;padding:0 24px;border-radius:25px;font-weight:700;text-decoration:none;background:#fff;color:var(--night)}
+.go a+a{background:none;color:#fff;box-shadow:inset 0 0 0 2px #596070}
+.go a:hover{background:#dfe6ff}.go a+a:hover{background:#262a34}
+.urai{position:relative;flex:1;min-height:300px}
+.urai canvas{position:absolute;inset:0;width:100%;height:100%}
+.urai input{position:absolute;left:0;top:50%;width:100%;height:64px;margin:-32px 0 0;background:none;appearance:none;-webkit-appearance:none;cursor:grab;touch-action:pan-y}
+.urai input:active{cursor:grabbing}
+.urai input::-webkit-slider-runnable-track{height:64px;background:none}
+.urai input::-moz-range-track{height:64px;background:none}
+.urai input::-webkit-slider-thumb{-webkit-appearance:none;width:64px;height:64px;border-radius:50%;border:0;background:var(--grip)}
+.urai input::-moz-range-thumb{width:64px;height:64px;border-radius:50%;border:0;background:var(--grip)}
+.urai{--grip:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cpath d='M26 23l-9 9 9 9M38 23l9 9-9 9' fill='none' stroke='%232F5BFF' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/contain}
+.hint{padding-bottom:28px;font-size:17px}
+
+.about{padding-block:clamp(64px,9vw,130px);display:grid;grid-template-columns:3fr 2fr;gap:24px 64px;align-items:end}
+.about p{color:var(--soft);font-size:20px}
+
+.make h2{margin-bottom:clamp(8px,2vw,24px)}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.trio svg{display:block;width:100%;height:auto;overflow:visible}
+.trio .txt{padding:22px clamp(16px,3vw,48px) 0 max(5vw,20px)}
+.trio article:first-child .txt{padding-left:max(5vw,20px,50vw - 620px)}
+.trio p{color:var(--soft);margin-top:10px}
+.tag{display:inline-block;margin-top:16px;padding:5px 14px;border-radius:16px;background:var(--blue);color:#fff;font-weight:700;font-size:16px}
+.tag.plan{background:none;color:var(--ink);box-shadow:inset 0 0 0 2px var(--rule)}
+.l{fill:none;stroke:var(--line);stroke-width:11;stroke-linejoin:round;stroke-linecap:round}
+.l.edge{stroke-linecap:butt}
+.k{fill:none;stroke:var(--ink);stroke-width:9;stroke-linecap:round;stroke-linejoin:round}
+
+.vision{background:var(--blue);color:#fff;margin-top:clamp(72px,9vw,130px);padding-block:clamp(72px,10vw,150px) clamp(56px,7vw,100px);overflow:hidden}
+.vision h2{font-size:clamp(36px,6vw,76px);max-width:14em}
+.vision svg{display:block;width:100%;height:clamp(110px,15vw,210px);margin-top:clamp(36px,5vw,64px);overflow:visible}
+
+.film{padding-block:clamp(64px,9vw,120px)}
+.film .in{display:grid;grid-template-columns:1fr minmax(0,340px);gap:40px 80px;align-items:center;justify-content:space-between}
+.film p{font-size:20px;margin-top:18px;max-width:26em}
+.film video{display:block;width:100%;aspect-ratio:9/16;border-radius:30px;background:#000;box-shadow:0 0 0 2px #343946}
+
+.follow{padding-block:clamp(64px,9vw,120px)}
+.follow ul{list-style:none;padding:0;margin-top:32px;border-top:2px solid var(--rule)}
+.follow a{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:0 24px;padding:18px 0;border-bottom:2px solid var(--rule);text-decoration:none;font-size:clamp(22px,2.6vw,32px);font-weight:700;line-height:1.3}
+.follow a span{font-size:18px;font-weight:500;color:var(--soft)}
+.follow a:hover,.follow a:hover span{color:var(--line)}
+
+footer .in{display:flex;flex-wrap:wrap;gap:16px 32px;justify-content:space-between;align-items:center;padding-block:36px}
+footer p{font-size:16px}
+
+@media(max-width:760px){.about{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){
+nav a:not(:last-child){display:none}nav a{padding-inline:0}
+.urai{min-height:270px}
+.trio{grid-template-columns:minmax(0,1fr);gap:56px}.trio .txt{padding-inline:20px}
+.film .in{grid-template-columns:minmax(0,1fr)}.film video{max-width:320px;margin-inline:auto}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body>
+<div class="dark hero">
+<header><div class="in">
+<a href="#atas" aria-label="Tropoka, ke atas"><svg viewBox="0 30 662 142" role="img" aria-label="Tropoka"><g fill="none" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"><path stroke="#fff" d="M24 100V73A21 21 0 0 1 66 73V127A21 21 0 0 0 108 127V100"/><path stroke="#5E82FF" d="M145 100H179"/></g><path fill="#fff" d="M269.5 72L269.5 87.6L257.1 87.6L257.1 136L241.5 136L241.5 87.6L232 87.6L232 72L241.5 72L241.5 51.9L257.1 51.9L257.1 72L269.5 72M293.5 136L277.9 136L277.8 72L293.4 72L293.5 77.7Q296.8 74.2 301.3 72.2Q305.9 70.2 311.1 70.2Q314.6 70.2 318.1 71.2L312 87Q309.6 86 307.1 86Q303.4 86 300.3 87.8Q297.2 89.7 295.3 92.8Q293.5 95.9 293.5 99.6L293.5 136M347.3 137.7Q338.4 137.7 331.2 133.1Q323.9 128.6 319.6 120.9Q315.3 113.3 315.3 104Q315.3 97 317.8 90.8Q320.3 84.7 324.6 80.1Q329 75.5 334.8 72.8Q340.7 70.2 347.3 70.2Q356.1 70.2 363.4 74.8Q370.6 79.3 374.9 87Q379.3 94.7 379.3 104Q379.3 111 376.8 117.1Q374.3 123.1 369.9 127.8Q365.5 132.4 359.7 135Q353.9 137.7 347.3 137.7M347.3 122Q351.9 122 355.6 119.6Q359.4 117.1 361.5 113Q363.6 108.9 363.6 104Q363.6 99 361.4 94.9Q359.2 90.8 355.5 88.3Q351.7 85.8 347.3 85.8Q342.7 85.8 338.9 88.3Q335.2 90.8 333.1 95Q330.9 99.1 330.9 104Q330.9 109.1 333.1 113.2Q335.4 117.2 339.1 119.6Q342.8 122 347.3 122M401.7 128L401.7 168L386.1 168L386.1 72L401.7 72L401.7 80.1Q404.9 75.8 409.4 73.1Q414 70.3 420.2 70.3Q427.2 70.3 433.3 73Q439.4 75.6 444 80.2Q448.6 84.9 451.2 90.9Q453.8 97 453.8 104Q453.8 111 451.2 117.1Q448.6 123.3 444 127.9Q439.4 132.5 433.3 135.2Q427.2 137.8 420.2 137.8Q414 137.8 409.4 135.1Q404.9 132.4 401.7 128M420 85.4Q415.1 85.4 411.3 87.9Q407.4 90.4 405.2 94.7Q403.1 98.9 403.1 104Q403.1 109.1 405.2 113.4Q407.4 117.6 411.3 120.2Q415.1 122.7 420 122.7Q424.9 122.7 429 120.2Q433.1 117.7 435.5 113.4Q438 109.2 438 104Q438 98.9 435.5 94.7Q433.1 90.4 429 87.9Q425 85.4 420 85.4M489 137.7Q480.2 137.7 472.9 133.1Q465.7 128.6 461.3 120.9Q457 113.3 457 104Q457 97 459.5 90.8Q462 84.7 466.4 80.1Q470.8 75.5 476.6 72.8Q482.4 70.2 489 70.2Q497.9 70.2 505.1 74.8Q512.4 79.3 516.7 87Q521 94.7 521 104Q521 111 518.5 117.1Q516 123.1 511.6 127.8Q507.3 132.4 501.5 135Q495.7 137.7 489 137.7M489 122Q493.7 122 497.4 119.6Q501.1 117.1 503.3 113Q505.4 108.9 505.4 104Q505.4 99 503.2 94.9Q501 90.8 497.2 88.3Q493.5 85.8 489 85.8Q484.4 85.8 480.7 88.3Q477 90.8 474.8 95Q472.6 99.1 472.6 104Q472.6 109.1 474.9 113.2Q477.1 117.2 480.9 119.6Q484.6 122 489 122M562.2 98.2L584.1 136L566.1 136L551.5 110.8L542.5 121.5L542.5 136L526.9 136L526.9 40L542.5 40L542.5 97.3L563.7 72L584.1 72L562.2 98.2M635.7 80.2L635 72L650.6 72L650.6 136L635 136L634.3 128.1Q631.7 132.4 627.4 135Q623 137.7 617.2 137.7Q610 137.7 603.8 135Q597.6 132.3 592.9 127.6Q588.2 122.8 585.6 116.6Q582.9 110.4 582.9 103.3Q582.9 96.4 585.4 90.4Q588 84.4 592.5 79.9Q597.1 75.3 603 72.8Q609 70.2 615.8 70.2Q622.1 70.2 627.2 73Q632.2 75.8 635.7 80.2M616.8 122.6Q621.8 122.6 625.6 120.1Q629.4 117.6 631.6 113.4Q633.8 109.1 633.8 104Q633.8 98.8 631.6 94.6Q629.4 90.3 625.6 87.8Q621.7 85.3 616.8 85.3Q611.8 85.3 607.8 87.8Q603.7 90.4 601.3 94.6Q598.9 98.8 598.9 104Q598.9 109.2 601.3 113.4Q603.8 117.6 607.8 120.1Q611.9 122.6 616.8 122.6"/></svg></a>
+<nav aria-label="Menu"><a href="#produk">Yang dibikin</a><a href="#visi">Visi</a><a href="#video">Video</a><a href="#ikuti">Ikuti kami</a></nav>
+</div></header>
+<div class="in say" id="atas">
+<h1>Cara baru, jalan baru.</h1>
+<p>Teknologi simpel buat siapa aja, dari aplikasi sampai robot.</p>
+<div class="go"><a href="#produk">Lihat yang lagi dibikin</a><a href="#video">Tonton videonya</a></div>
+</div>
+<div class="urai"><canvas id="c" aria-hidden="true"></canvas><input id="ribet" type="range" min="0" max="1000" value="620" aria-label="Tingkat keribetan, geser ke kiri sampai garisnya lurus"></div>
+<p class="in hint" id="hint" aria-live="polite">Geser bulatannya ke kiri buat ngelurusin yang ribet.</p>
+</div>
+<main>
+<section class="in about">
+<h2>Tropoka itu startup yang bikin teknologi simpel buat siapa aja.</h2>
+<p>Banyak urusan harian yang ribetnya nggak perlu. Kami ngurai yang kusut itu satu-satu, sampai tinggal satu garis lurus yang gampang diikuti.</p>
+</section>
+
+<section class="make" id="produk">
+<div class="in"><h2>Yang lagi kami bikin</h2></div>
+<div class="trio">
+<article>
+<svg viewBox="0 0 400 360" role="img" aria-label="Gambar HP dengan peta dan rute transportasi">
+<g id="kota"></g>
+<rect class="k" x="112" y="12" width="176" height="336" rx="30"/><path class="k" d="M184 32h32" stroke-width="6"/>
+<path class="l edge" d="M-3 300H128Q152 300 152 276V160Q152 136 176 136H224Q248 136 248 160V276Q248 300 272 300H403"/>
+<g transform="translate(200 132)"><rect x="-30" y="-19" width="60" height="34" rx="9" fill="var(--ink)"/><path d="M-21-10h11v10h-11zM-5-10h11v10h-11zM11-10h11v10h-11z" fill="var(--paper)"/><circle cx="-15" cy="16" r="7" fill="var(--ink)" stroke="var(--paper)" stroke-width="3"/><circle cx="15" cy="16" r="7" fill="var(--ink)" stroke="var(--paper)" stroke-width="3"/></g>
+</svg>
+<div class="txt"><h3>Aplikasi transportasi</h3><p>Lihat posisi transportasi di peta 3D, dihitung dari jadwalnya.</p><span class="tag">Coming soon</span></div>
+</article>
+<article>
+<svg viewBox="0 0 400 360" role="img" aria-label="Gambar hati dengan garis detak jantung">
+<path class="l edge" d="M-3 300H176Q200 300 186 286C120 232 82 190 82 136C82 88 116 58 150 58C176 58 192 74 200 92C208 74 224 58 250 58C284 58 318 88 318 136C318 190 280 232 214 286Q200 300 224 300H403"/>
+<path class="k" d="M124 158H164L182 116L210 200L228 158H276"/>
+</svg>
+<div class="txt"><h3>Aplikasi kesehatan</h3><p>Biar ngurus badan sendiri nggak berasa ribet. Detailnya nyusul.</p><span class="tag">Coming soon</span></div>
+</article>
+<article>
+<svg viewBox="0 0 400 360" role="img" aria-label="Gambar robot yang melambaikan tangan">
+<path class="l edge" d="M-3 300H122Q136 300 136 286V222Q136 202 156 202H244Q264 202 264 222V286Q264 300 278 300H403"/>
+<path class="l" d="M200 202V176M136 236Q98 236 98 188M264 236Q304 232 306 160"/><path class="l" d="M180 246H220" opacity=".45"/>
+<g transform="rotate(4 200 110)"><path class="l" d="M200 48V26"/><circle cx="200" cy="20" r="11" fill="var(--line)"/><rect class="l" x="130" y="50" width="140" height="122" rx="36"/>
+<g id="mata" fill="var(--ink)"><circle cx="172" cy="104" r="11"/><circle cx="228" cy="104" r="11"/></g><path class="k" d="M182 134Q200 148 218 134" stroke-width="7"/></g>
+</svg>
+<div class="txt"><h3>Robot</h3><p>Langkah setelah aplikasi: bantuan yang bisa gerak sendiri.</p><span class="tag plan">Masih rencana</span></div>
+</article>
+</div>
+</section>
+
+<section class="vision" id="visi">
+<div class="in"><h2>Visi kami: bikin urusan sehari-hari jadi lebih gampang lewat teknologi.</h2></div>
+<svg id="v" aria-hidden="true"><path fill="none" stroke="#fff" stroke-linejoin="round"/></svg>
+</section>
+
+<section class="dark film" id="video"><div class="in">
+<div><h2>Kenalan sama Tropoka dalam 35 detik.</h2><p>Dari garis kusut sampai robot. Kalau mau dibagiin, videonya juga ada di YouTube.</p>
+<div class="go"><a href="https://youtube.com/shorts/L7BoG4ZA4Jw" target="_blank" rel="noopener">Buka di YouTube</a></div></div>
+<video controls playsinline preload="none" poster="poster.jpg" src="perkenalan-tropoka.mp4" aria-label="Video perkenalan Tropoka"></video>
+</div></section>
+
+<section class="in follow" id="ikuti">
+<h2>Ikuti perjalanannya</h2>
+<ul>
+<li><a href="https://www.instagram.com/tropoka.studio/" target="_blank" rel="noopener">Instagram <span>@tropoka.studio</span></a></li>
+<li><a href="https://www.threads.com/@tropoka.studio" target="_blank" rel="noopener">Threads <span>@tropoka.studio</span></a></li>
+<li><a href="https://x.com/tropoka_studio" target="_blank" rel="noopener">X <span>@tropoka_studio</span></a></li>
+<li><a href="https://www.youtube.com/@tropoka.studio" target="_blank" rel="noopener">YouTube <span>@tropoka.studio</span></a></li>
+<li><a href="https://www.facebook.com/profile.php?id=61597743105856" target="_blank" rel="noopener">Facebook <span>Tropoka</span></a></li>
+</ul>
+</section>
+</main>
+<footer class="dark"><div class="in"><svg viewBox="0 30 662 142" role="img" aria-label="Tropoka"><g fill="none" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"><path stroke="#fff" d="M24 100V73A21 21 0 0 1 66 73V127A21 21 0 0 0 108 127V100"/><path stroke="#5E82FF" d="M145 100H179"/></g><path fill="#fff" d="M269.5 72L269.5 87.6L257.1 87.6L257.1 136L241.5 136L241.5 87.6L232 87.6L232 72L241.5 72L241.5 51.9L257.1 51.9L257.1 72L269.5 72M293.5 136L277.9 136L277.8 72L293.4 72L293.5 77.7Q296.8 74.2 301.3 72.2Q305.9 70.2 311.1 70.2Q314.6 70.2 318.1 71.2L312 87Q309.6 86 307.1 86Q303.4 86 300.3 87.8Q297.2 89.7 295.3 92.8Q293.5 95.9 293.5 99.6L293.5 136M347.3 137.7Q338.4 137.7 331.2 133.1Q323.9 128.6 319.6 120.9Q315.3 113.3 315.3 104Q315.3 97 317.8 90.8Q320.3 84.7 324.6 80.1Q329 75.5 334.8 72.8Q340.7 70.2 347.3 70.2Q356.1 70.2 363.4 74.8Q370.6 79.3 374.9 87Q379.3 94.7 379.3 104Q379.3 111 376.8 117.1Q374.3 123.1 369.9 127.8Q365.5 132.4 359.7 135Q353.9 137.7 347.3 137.7M347.3 122Q351.9 122 355.6 119.6Q359.4 117.1 361.5 113Q363.6 108.9 363.6 104Q363.6 99 361.4 94.9Q359.2 90.8 355.5 88.3Q351.7 85.8 347.3 85.8Q342.7 85.8 338.9 88.3Q335.2 90.8 333.1 95Q330.9 99.1 330.9 104Q330.9 109.1 333.1 113.2Q335.4 117.2 339.1 119.6Q342.8 122 347.3 122M401.7 128L401.7 168L386.1 168L386.1 72L401.7 72L401.7 80.1Q404.9 75.8 409.4 73.1Q414 70.3 420.2 70.3Q427.2 70.3 433.3 73Q439.4 75.6 444 80.2Q448.6 84.9 451.2 90.9Q453.8 97 453.8 104Q453.8 111 451.2 117.1Q448.6 123.3 444 127.9Q439.4 132.5 433.3 135.2Q427.2 137.8 420.2 137.8Q414 137.8 409.4 135.1Q404.9 132.4 401.7 128M420 85.4Q415.1 85.4 411.3 87.9Q407.4 90.4 405.2 94.7Q403.1 98.9 403.1 104Q403.1 109.1 405.2 113.4Q407.4 117.6 411.3 120.2Q415.1 122.7 420 122.7Q424.9 122.7 429 120.2Q433.1 117.7 435.5 113.4Q438 109.2 438 104Q438 98.9 435.5 94.7Q433.1 90.4 429 87.9Q425 85.4 420 85.4M489 137.7Q480.2 137.7 472.9 133.1Q465.7 128.6 461.3 120.9Q457 113.3 457 104Q457 97 459.5 90.8Q462 84.7 466.4 80.1Q470.8 75.5 476.6 72.8Q482.4 70.2 489 70.2Q497.9 70.2 505.1 74.8Q512.4 79.3 516.7 87Q521 94.7 521 104Q521 111 518.5 117.1Q516 123.1 511.6 127.8Q507.3 132.4 501.5 135Q495.7 137.7 489 137.7M489 122Q493.7 122 497.4 119.6Q501.1 117.1 503.3 113Q505.4 108.9 505.4 104Q505.4 99 503.2 94.9Q501 90.8 497.2 88.3Q493.5 85.8 489 85.8Q484.4 85.8 480.7 88.3Q477 90.8 474.8 95Q472.6 99.1 472.6 104Q472.6 109.1 474.9 113.2Q477.1 117.2 480.9 119.6Q484.6 122 489 122M562.2 98.2L584.1 136L566.1 136L551.5 110.8L542.5 121.5L542.5 136L526.9 136L526.9 40L542.5 40L542.5 97.3L563.7 72L584.1 72L562.2 98.2M635.7 80.2L635 72L650.6 72L650.6 136L635 136L634.3 128.1Q631.7 132.4 627.4 135Q623 137.7 617.2 137.7Q610 137.7 603.8 135Q597.6 132.3 592.9 127.6Q588.2 122.8 585.6 116.6Q582.9 110.4 582.9 103.3Q582.9 96.4 585.4 90.4Q588 84.4 592.5 79.9Q597.1 75.3 603 72.8Q609 70.2 615.8 70.2Q622.1 70.2 627.2 73Q632.2 75.8 635.7 80.2M616.8 122.6Q621.8 122.6 625.6 120.1Q629.4 117.6 631.6 113.4Q633.8 109.1 633.8 104Q633.8 98.8 631.6 94.6Q629.4 90.3 625.6 87.8Q621.7 85.3 616.8 85.3Q611.8 85.3 607.8 87.8Q603.7 90.4 601.3 94.6Q598.9 98.8 598.9 104Q598.9 109.2 601.3 113.4Q603.8 117.6 607.8 120.1Q611.9 122.6 616.8 122.6"/></svg><p>© 2026 Tropoka</p></div></footer>
+<script>
+{
+const $=i=>document.getElementById(i),TAU=Math.PI*2,still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+
+// Garis hero: kiri kusut, kanan lurus, batasnya di bulatan.
+const cv=$('c'),g=cv.getContext('2d'),r=$('ribet'),hint=$('hint');
+const smooth=x=>{x=Math.min(1,Math.max(0,x));return x*x*(3-2*x)};
+const draw=()=>{
+  const w=cv.clientWidth,h=cv.clientHeight,d=Math.min(devicePixelRatio||1,2);
+  if(!w)return;
+  if(cv.width!==Math.round(w*d)||cv.height!==Math.round(h*d)){cv.width=Math.round(w*d);cv.height=Math.round(h*d)}
+  g.setTransform(d,0,0,d,0,0);g.clearRect(0,0,w,h);
+  const v=r.value/1000,cut=32+v*(w-64),m=h/2,sw=w<640?13:22,loops=w<640?4.5:Math.max(5,Math.round(w/190)),R=(h-sw)/2-8;
+  const at=t=>{
+    const x=t*w,e=smooth((cut-x)/(w<640?70:w<1000?130:220))*smooth(x/90+.25),a=TAU*loops*t;
+    return[x+e*R*.95*Math.sin(a+.6*Math.sin(a*.37)),m-e*R*(.66*Math.cos(a)+.34*Math.sin(a*.43+1))]};
+  const n=Math.round(loops*44),end=cut/w,P=[];
+  for(let i=0;i<=n;i++)P.push(at(-.12+(end+.12)*i/n));
+  g.lineJoin='round';
+  const seg=(a,b)=>{g.beginPath();g.moveTo(...P[a]);for(let i=a+1;i<=b;i++)g.lineTo(...P[i]);g.stroke()};
+  g.lineCap='butt';g.strokeStyle='#5E82FF';g.lineWidth=sw;g.beginPath();g.moveTo(cut,m);g.lineTo(w,m);g.stroke();
+  for(let i=0;i<n;i+=3){const j=Math.min(n,i+3);
+    g.lineCap='butt';g.strokeStyle='#111318';g.lineWidth=sw+10;seg(i,j);
+    g.lineCap='round';g.strokeStyle='#fff';g.lineWidth=sw;seg(Math.max(0,i-3),j)}
+};
+const say=()=>{const t=r.value<40?'Nah, jadi gampang.':'Geser bulatannya ke kiri buat ngelurusin yang ribet.';if(hint.textContent!==t)hint.textContent=t};
+let touched=false;
+r.addEventListener('input',()=>{touched=true;draw();say()});
+const ro=new ResizeObserver(draw);ro.observe(cv);
+if(!still){const t0=performance.now(),step=t=>{if(touched)return;const p=Math.min(1,(t-t0)/1500);r.value=1000-380*smooth(p);draw();if(p<1)requestAnimationFrame(step)};requestAnimationFrame(step)}
+
+// Gedung-gedung kecil di peta
+$('kota').innerHTML=[[128,64,34,40],[176,52,44,46],[236,70,36,34],[172,176,30,52],[212,196,26,38],[128,196,12,60],[262,190,12,56],[172,258,54,40],[128,318,46,16],[212,316,58,18]]
+  .map(([x,y,w,h])=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="4" fill="var(--side)"/><rect x="${x}" y="${y}" width="${w}" height="${h*.62}" rx="4" fill="var(--block)"/>`).join('');
+
+// Garis di bagian visi: bergelombang lalu lurus
+const vs=$('v'),vp=vs.firstElementChild;
+const wave=()=>{const w=vs.clientWidth,h=vs.clientHeight;let s='';
+  for(let i=0;i<=160;i++){const x=(w+40)*i/160-20,a=(1-smooth(i/105))*h*.42;s+=(i?'L':'M')+x.toFixed(1)+' '+(h/2-a*Math.sin(i/160*TAU*4)).toFixed(1)}
+  vp.setAttribute('d',s);vp.setAttribute('stroke-width',w<640?13:22)};
+const rv=new ResizeObserver(wave);rv.observe(vs);
+
+// Mata robot ngikutin kursor
+const eye=$('mata');
+addEventListener('pointermove',e=>{const b=eye.getBoundingClientRect(),x=e.clientX-b.x-b.width/2,y=e.clientY-b.y-b.height/2,l=Math.hypot(x,y)||1,k=Math.min(1,l/200)*8;eye.setAttribute('transform',`translate(${x/l*k} ${y/l*k})`)},{passive:true});
+}
+</script>
+</body></html>
